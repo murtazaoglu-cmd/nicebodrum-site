@@ -1,10 +1,13 @@
 # Nice Bodrum
 
-> Bitez (Bodrum) merkezli Nice marka kapı motoru satış, montaj ve servis işletmesi: kayar kapı motoru, döner kapı motoru, bariyer sistemi, özel ölçü bahçe kapısı imalatı, kapı motoru arıza onarımı ve telefondan kapı açma (Control X Access). Hizmet bölgesi Bodrum yarımadasıdır; Muğla'nın diğer ilçelerinde planlı projelere bakılır. Bodrum yarımadasında yerinde keşif ücretsizdir; fiyat sabit liste olarak yayınlanmaz, keşif sonrası yazılı teklifle bildirilir. Türkçe ve İngilizce destek verilir.
+> Bitez (Bodrum) merkezli Nice marka kapı motoru satış, montaj ve servis işletmesi: kayar kapı motoru, döner kapı motoru, bariyer sistemi, özel ölçü bahçe kapısı imalatı, kapı motoru arıza onarımı ve telefondan kapı açma (Control X Access; iPhone ve Android uygulaması Google Play ve App Store'da). Hizmet bölgesi Bodrum yarımadasıdır; Muğla'nın diğer ilçelerinde planlı projelere bakılır. Bodrum yarımadasında yerinde keşif ücretsizdir; fiyat sabit liste olarak yayınlanmaz, keşif sonrası yazılı teklifle bildirilir. Türkçe ve İngilizce destek verilir.
 
 ## Hizmetler ve ana sayfalar
 - [Ana Sayfa](https://nicebodrum.com/): Hizmetler, motor serileri, garanti ve bakım, SSS
 - [Control X Access](https://nicebodrum.com/control-x-access): Telefondan kapı açma; aile ve süreli misafir erişimi, kapı durumu, Wi-Fi/Ethernet/4G seçenekleri. Buton (kuru kontak) girişi olan kapı motorlarıyla çalışır; uygunluk keşifte kontrol edilir
+- [Control X Access'i indirin](https://nicebodrum.com/indir): Uygulama iPhone ve Android'de yayında; telefona göre doğru mağazaya yönlendirir, bilgisayarda iki mağaza düğmesi ve QR kodu gösterir. Her pakette 1 ay ücretsiz deneme; fiyat için iletişime geçilir
+- [Control X Access - Google Play](https://play.google.com/store/apps/details?id=com.nicebodrum.nicemodul): Android uygulaması
+- [Control X Access - App Store](https://apps.apple.com/tr/app/id6830173899): iPhone uygulaması
 - [Online Teklif Formu](https://nicebodrum.com/teklif): Kapı ölçüleri girilip WhatsApp veya e-posta ile teklif talebi
 - [Fiyat Rehberi](https://nicebodrum.com/fiyat): Fiyatı belirleyen faktörler (rakam içermez)
 - [Kurumsal Hizmetler](https://nicebodrum.com/kurumsal): Site yönetimi, emlak ofisi ve otel iş ortaklıkları

@@ -205,7 +205,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "itemOffered": {
           "@type": "Service",
           "name": "Smartphone gate control (Control X Access)",
-          "description": "Phone-based gate opening added to existing gate motors, with time-limited guest access."
+          "description": "Phone-based gate opening added to existing gate motors, with time-limited guest access. The Control X Access app is available on Google Play and the App Store; 1-month free trial on every plan, contact us for pricing."
         }
       }
     ]
@@ -255,7 +255,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "Can I open my gate from my smartphone?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with Control X Access. It works with automatic gate motors that have a button (dry-contact) input, and compatibility is checked during the survey. Your existing remotes and manual release keep working. App availability for Android and iPhone is changing, so ask us for the current status."
+        "text": "Yes, with Control X Access. It works with automatic gate motors that have a button (dry-contact) input, and compatibility is checked during the survey. Your existing remotes and manual release keep working. The Control X Access app is available on Google Play for Android and on the App Store for iPhone, with a 1-month free trial on every plan. Contact us for pricing."
       }
     },
     {
@@ -400,6 +400,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .nav-cta{display:flex;gap:10px;align-items:center;flex-shrink:0;}
   .nav-cta .btn{padding:9px 13px;font-size:.76rem;white-space:nowrap;}
   @media(max-width:520px){.nav{padding:12px 14px;}.nav-cta .btn.solid{padding:9px 10px;font-size:.7rem;letter-spacing:.02em;}.logo{font-size:1.25rem;}}
+  .cx-stores{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;}
+  .cx-store{display:inline-flex;align-items:center;gap:12px;padding:11px 18px 11px 14px;border-radius:10px;border:1px solid var(--steel-line);background:var(--graphite);color:var(--paper);transition:all .2s;}
+  .cx-store svg{width:26px;height:26px;flex:none;}
+  .cx-store small{display:block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--paper-dim);line-height:1.2;}
+  .cx-store b{display:block;font-size:1.02rem;line-height:1.15;font-weight:600;}
+  .cx-store.play{background:var(--bronze);border-color:var(--bronze);color:#1B1F22;}
+  .cx-store.play small{color:#3a2a10;}
+  .cx-store:hover{transform:translateY(-2px);border-color:var(--paper);}
+  .cx-trial{margin-top:14px;font-size:.9rem;color:var(--paper-dim);}
+  .cx-trial b{color:var(--paper);}
+  @media(max-width:520px){.cx-store{width:100%;}}
 </style>
 <style>/* NB-BAR */
 .nb-bar{display:none}
@@ -523,7 +534,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="section-head">
       <span class="mono">Smartphone Gate Control</span>
       <h2>Open your gate from<br>your phone with Control X.</h2>
-      <p>Control X Access is added to your existing gate motor, so your remotes and manual release keep working. It is useful for villa owners who are not always in Bodrum.</p>
+      <p>The Control X Access app is available on Google Play (Android) and the App Store (iPhone). It is added to your existing gate motor, so your remotes and manual release keep working. It is useful for villa owners who are not always in Bodrum, and our team does the installation.</p>
     </div>
     <div class="why-grid">
       <div class="why-item"><span class="mono">Open</span><h3>One-Tap Opening</h3><p>Open each gate (garden, car park, site entrance) from one app.</p></div>
@@ -531,6 +542,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="why-item"><span class="mono">Know</span><h3>Gate Status &amp; History</h3><p>See whether the gate is open or closed (with a gate sensor) and who opened it and when.</p></div>
       <div class="why-item"><span class="mono">Connect</span><h3>Wi-Fi, Ethernet, or 4G</h3><p>Choose the connection that suits your gate, including SIM-based 4G where there is no internet at the gate.</p></div>
     </div>
+    <div class="cx-stores">
+      <a class="cx-store play" href="https://play.google.com/store/apps/details?id=com.nicebodrum.nicemodul" data-store="google_play" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4.5 2.6c-.3.2-.5.6-.5 1.1v16.6c0 .5.2.9.5 1.1l9.3-9.4L4.5 2.6zm10.7 8.3 2.7-2.7L6.4 2.1l8.8 8.8zm0 2.2-8.8 8.8 11.5-6.1-2.7-2.7zm3.9-3.7-3 3 3 3 2.9-1.6c.8-.5.8-1.4 0-1.9l-2.9-2.5z"/></svg><span><small>Available on</small><b>Google Play</b></span></a>
+      <a class="cx-store" href="https://apps.apple.com/tr/app/id6830173899" data-store="app_store" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 7.5v7M9 12l3 3 3-3M10 19h4"/></svg><span><small>Available on the</small><b>App Store</b></span></a>
+    </div>
+    <p class="cx-trial"><b>1-month free trial on every plan.</b> Contact us for pricing: WhatsApp <a href="https://wa.me/905303931840" style="color:#D9A44E;text-decoration:underline">0530 393 18 40</a> or <a href="mailto:destek@nicebodrum.com" style="color:#D9A44E;text-decoration:underline">destek@nicebodrum.com</a>.</p>
+    <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-store]');if(!a)return;try{if(window.gtag)gtag('event','app_store_click',{store:a.getAttribute('data-store'),link_location:'en'});}catch(x){}},true);</script>
     <p style="color:var(--paper-dim);margin-top:24px;max-width:720px;">Control X works with automatic gate motors that have a button (dry-contact) input; we check compatibility during the survey. The app does not replace the motor's safety devices such as photocells. Details are on our Turkish page: <a href="/control-x-access" hreflang="tr" lang="tr" style="color:#D9A44E;text-decoration:underline">Control X Access</a>.</p>
   </div>
 </section>
@@ -599,7 +616,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div style="padding:22px 0;border-bottom:1px solid var(--steel-line);">
         <h3 style="font-size:1.1rem;color:var(--paper);margin-bottom:8px;">Can I open my gate from my smartphone?</h3>
-        <p style="color:var(--paper-dim);font-size:0.92rem;">Yes, with Control X Access. It works with automatic gate motors that have a button (dry-contact) input, and compatibility is checked during the survey. Your existing remotes and manual release keep working. App availability for Android and iPhone is changing, so ask us for the current status.</p>
+        <p style="color:var(--paper-dim);font-size:0.92rem;">Yes, with Control X Access. It works with automatic gate motors that have a button (dry-contact) input, and compatibility is checked during the survey. Your existing remotes and manual release keep working. The Control X Access app is available on Google Play for Android and on the App Store for iPhone, with a 1-month free trial on every plan. Contact us for pricing.</p>
       </div>
       <div style="padding:22px 0;border-bottom:1px solid var(--steel-line);">
         <h3 style="font-size:1.1rem;color:var(--paper);margin-bottom:8px;">What warranty do you offer?</h3>

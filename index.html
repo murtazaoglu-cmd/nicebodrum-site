@@ -184,7 +184,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "itemOffered": {
           "@type": "Service",
           "name": "Control X Access ile Telefondan Kapı Açma",
-          "description": "Mevcut kapı motoruna eklenen telefonla kapı açma sistemi; süreli misafir erişimi.",
+          "description": "Mevcut kapı motoruna eklenen telefonla kapı açma sistemi; süreli misafir erişimi. Control X Access uygulaması Google Play ve App Store'da; her pakette 1 ay ücretsiz deneme, fiyat için iletişime geçin.",
           "url": "https://nicebodrum.com/control-x-access"
         }
       }
@@ -205,6 +205,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "Turkish",
     "English"
   ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Control X Access",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "UtilitiesApplication",
+  "url": "https://nicebodrum.com/control-x-access",
+  "installUrl": ["https://play.google.com/store/apps/details?id=com.nicebodrum.nicemodul", "https://apps.apple.com/tr/app/id6830173899"],
+  "publisher": {"@id": "https://nicebodrum.com/#business"}
 }
 </script>
 <script type="application/ld+json">
@@ -748,7 +760,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .cx-actions .btn.cx:hover{background:#F4F8FF;border-color:#F4F8FF;}
   .cx-actions .btn.cx-ghost{border-color:#FFAA3C;color:#FFAA3C;}
   .cx-actions .btn.cx-ghost:hover{background:#FFAA3C;color:#071B3A;}
-  .cx-soon{margin-top:16px;font-size:.82rem;color:#A9C0DE;}
+  .cx-stores{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;}
+  .cx-store{display:inline-flex;align-items:center;gap:12px;padding:11px 18px 11px 14px;border-radius:12px;border:1px solid #1B3F73;background:#0A2550;color:#F4F8FF;transition:all .2s;}
+  .cx-store svg{width:26px;height:26px;flex:none;}
+  .cx-store small{display:block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:#A9C0DE;line-height:1.2;}
+  .cx-store b{display:block;font-size:1.02rem;line-height:1.15;font-weight:600;}
+  .cx-store.play{background:#FFAA3C;border-color:#FFAA3C;color:#071B3A;}
+  .cx-store.play small{color:#3a2a0c;}
+  .cx-store:hover{transform:translateY(-2px);border-color:#78BEFF;}
+  .cx-store.play:hover{background:#F4F8FF;border-color:#F4F8FF;}
+  .cx-trial{margin-top:16px;font-size:.88rem;color:#A9C0DE;}
+  .cx-trial b{color:#F4F8FF;}
+  .cx-trial a{color:#78BEFF;text-decoration:underline;text-underline-offset:3px;}
+  @media(max-width:520px){.cx-store{width:100%;}}
   .cx-phone{display:flex;justify-content:center;}
   .cx-phone img{width:min(280px,66vw);height:auto;border-radius:26px;border:1px solid #1B3F73;box-shadow:0 26px 60px rgba(0,0,0,.5);}
   @media(max-width:900px){.cx-grid{grid-template-columns:1fr;}.cx-promo{padding:56px 0;}}
@@ -1005,19 +1029,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div>
       <span class="mono">Yeni · Control X Access</span>
       <h2>Kapınız artık <em>telefonunuzda.</em></h2>
-      <p class="cx-lead">Bahçe ve site kapınızı Control X Access uygulamasıyla açın, durumunu her yerden görün, ailenize ve misafirlerinize güvenle erişim verin. Mevcut kapı motorunuza eklenir, kumandanız çalışmaya devam eder.</p>
-      <ul class="cx-tags"><li>Tek dokunuşla aç</li><li>Aile ve misafir erişimi</li><li>Wi-Fi • Ethernet • 4G</li></ul>
+      <p class="cx-lead">Bahçe kapınızı, garajınızı ya da sitenizin giriş kapısını tek dokunuşla açın. Mevcut kapı motorunuza takılır; aileniz, misafirleriniz ve görevlileriniz için erişimi siz belirlersiniz. Kurulumu Nice Bodrum ekibi yapar.</p>
+      <ul class="cx-tags"><li>Villa ve evler</li><li>Siteler ve apartmanlar</li><li>İşyerleri</li><li>iPhone ve Android</li></ul>
+      <div class="cx-stores">
+        <a class="cx-store play" href="https://play.google.com/store/apps/details?id=com.nicebodrum.nicemodul" data-store="google_play" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4.5 2.6c-.3.2-.5.6-.5 1.1v16.6c0 .5.2.9.5 1.1l9.3-9.4L4.5 2.6zm10.7 8.3 2.7-2.7L6.4 2.1l8.8 8.8zm0 2.2-8.8 8.8 11.5-6.1-2.7-2.7zm3.9-3.7-3 3 3 3 2.9-1.6c.8-.5.8-1.4 0-1.9l-2.9-2.5z"/></svg><span><small>Android için</small><b>Google Play'den indirin</b></span></a>
+        <a class="cx-store" href="https://apps.apple.com/tr/app/id6830173899" data-store="app_store" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 7.5v7M9 12l3 3 3-3M10 19h4"/></svg><span><small>iPhone için</small><b>App Store'dan indirin</b></span></a>
+      </div>
+      <p class="cx-trial"><b>Her pakette 1 ay ücretsiz deneme.</b> Fiyat için bize ulaşın. <a href="/indir">Uygulamayı indirin</a></p>
       <div class="cx-actions">
         <a class="btn cx" href="/control-x-access">Control X Access'i inceleyin</a>
-        <a class="btn cx-ghost" href="https://wa.me/905303931840?text=Merhaba%2C%20Control%20X%20Access%20i%C3%A7in%20%C3%BCcretsiz%20ke%C5%9Fif%20istiyorum" target="_blank" rel="noopener">Ücretsiz keşif isteyin</a>
+        <a class="btn cx-ghost" href="https://wa.me/905303931840?text=Merhaba%2C%20Control%20X%20Access%20i%C3%A7in%20%C3%BCcretsiz%20ke%C5%9Fif%20istiyorum" target="_blank" rel="noopener">Keşif ve bilgi için yazın</a>
       </div>
-      <p class="cx-soon">Google Play'de yakında · App Store'da yakında</p>
     </div>
     <div class="cx-phone">
       <img src="/img/control-x/ekran-1.webp" width="450" height="800" loading="lazy" decoding="async" alt="Control X Access uygulamasında kapı açma ekranı">
     </div>
   </div>
 </section>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-store]');if(!a)return;try{if(window.gtag)gtag('event','app_store_click',{store:a.getAttribute('data-store'),link_location:'anasayfa'});}catch(x){}},true);
+</script>
 
 <!-- TECHNICAL SPECS -->
 <section class="tech" id="teknik">
