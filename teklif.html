@@ -322,6 +322,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <input type="hidden" name="_konu" value="Online Teklif Talebi">
       <input type="hidden" name="_donus" value="/teklif">
       <input type="text" name="website" style="position:absolute;left:-9999px" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_istemci" id="istemciKimlik" value="">
       <fieldset>
         <legend><span class="step-num">01</span><span class="step-title">İletişim Bilgileriniz</span></legend>
         <div class="field-grid">
@@ -430,7 +431,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </fieldset>
 
       <fieldset>
-        <legend><span class="step-num">04</span><span class="step-title">Ek Bilgi</span></legend>
+        <legend><span class="step-num">04</span><span class="step-title">Akıllı Kontrol ve Yedek Güç</span></legend>
+        <div class="field-grid">
+          <div class="field">
+            <label for="uzaktanKontrol">Telefondan Uzaktan Kapı Kontrolü (Control X Access)</label>
+            <select id="uzaktanKontrol" name="uzaktanKontrol">
+              <option value="">Seçiniz</option>
+              <option>Evet, telefondan kontrol etmek istiyorum</option>
+              <option>Bilgi almak istiyorum</option>
+              <option>Hayır, gerek yok</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="wifi">Motorun Yakınında Wi-Fi Var mı?</label>
+            <select id="wifi" name="wifi">
+              <option value="">Seçiniz</option>
+              <option>Evet, Wi-Fi sinyali ulaşıyor</option>
+              <option>Zayıf çekiyor</option>
+              <option>Hayır, yok</option>
+              <option>Bilmiyorum</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="akuAlternatifi">Elektrik Kesintisinde Çalışma (Yedek Akü)</label>
+            <select id="akuAlternatifi" name="akuAlternatifi">
+              <option value="">Seçiniz</option>
+              <option>Yedek akü eklemek istiyorum</option>
+              <option>Bilgi almak istiyorum</option>
+              <option>Hayır, gerek yok</option>
+            </select>
+          </div>
+        </div>
+        <p class="field-hint" style="margin-top:10px;">Emin değilseniz boş bırakın veya "Bilgi almak istiyorum" seçin; keşifte birlikte karar veririz.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step-num">05</span><span class="step-title">Ek Bilgi</span></legend>
         <div class="field-grid">
           <div class="field full">
             <label for="notlar">Açıklama / Özel İstekleriniz</label>
@@ -456,6 +492,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="summary-row"><span class="k">Malzeme</span><span class="v empty" data-field="kapiMalzeme">—</span></div>
         <div class="summary-row"><span class="k">Genişlik</span><span class="v empty" data-field="genislik">—</span></div>
         <div class="summary-row"><span class="k">Ağırlık</span><span class="v empty" data-field="agirlik">—</span></div>
+        <div class="summary-row"><span class="k">Uzaktan Kontrol</span><span class="v empty" data-field="uzaktanKontrol">—</span></div>
+        <div class="summary-row"><span class="k">Wi-Fi</span><span class="v empty" data-field="wifi">—</span></div>
+        <div class="summary-row"><span class="k">Yedek Akü</span><span class="v empty" data-field="akuAlternatifi">—</span></div>
       </div>
       <div class="summary-actions">
         <button type="button" class="btn solid wide" id="sendWhatsapp">WhatsApp ile Gönder</button>
@@ -534,7 +573,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   }
 
     const form = document.getElementById('quoteForm');
-  const fields = ['adSoyad','telefon','bolge','hizmet','mevcutDurum','kullanimSikligi','kapiTipi','kapiMalzeme','genislik','agirlik'];
+  const fields = ['adSoyad','telefon','bolge','hizmet','mevcutDurum','kullanimSikligi','kapiTipi','kapiMalzeme','genislik','agirlik','uzaktanKontrol','wifi','akuAlternatifi'];
 
   function updateSummary(){
     fields.forEach(name=>{
@@ -556,7 +595,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if(el) el.addEventListener('input', updateSummary);
   });
 
-  function buildMessage(){
+  function buildMessage(talepNo){
     const v = n => (document.getElementById(n) && document.getElementById(n).value.trim()) || '';
     let lines = [
       'Merhaba, Nice Bodrum üzerinden online teklif talebinde bulunuyorum:',
@@ -571,8 +610,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       'Kapı Malzemesi: ' + (v('kapiMalzeme') || '-'),
       'Genişlik: ' + (v('genislik') ? v('genislik') + ' m' : '-'),
       'Ağırlık: ' + (v('agirlik') ? v('agirlik') + ' kg' : '-'),
+      'Uzaktan Kontrol (Control X Access): ' + (v('uzaktanKontrol') || '-'),
+      'Motor Yakınında Wi-Fi: ' + (v('wifi') || '-'),
+      'Yedek Akü: ' + (v('akuAlternatifi') || '-'),
       'Not: ' + (v('notlar') || '-')
     ];
+    if(talepNo) lines.push('', 'Talep No: ' + talepNo);
     return lines.join('\n');
   }
 
@@ -589,11 +632,60 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     return true;
   }
 
+  // ---- Talep kaydı (panel) ----
+  // Form verisi, panele (/panel/api/talep.php) arka planda da gönderilir. Başarısız olsa bile
+  // WhatsApp / e-posta akışı değişmeden devam eder. Aynı istemci kimliği sunucuda tekilleştirilir.
+  const TALEP_URL = '/panel/api/talep.php';
+  const istemciKimlik = (function(){
+    try{ if(window.crypto && crypto.randomUUID) return crypto.randomUUID().replace(/-/g,''); }catch(e){}
+    return Date.now().toString(36) + Math.random().toString(36).slice(2,12) + Math.random().toString(36).slice(2,12);
+  })();
+  const istemciAlan = document.getElementById('istemciKimlik');
+  if(istemciAlan) istemciAlan.value = istemciKimlik;
+
+  function talepYuku(kaynak){
+    const o = {kaynak: kaynak, istemci_kimlik: istemciKimlik, website: (form.elements['website'] && form.elements['website'].value) || ''};
+    fields.concat(['eposta','notlar']).forEach(n=>{
+      const el = document.getElementById(n);
+      o[n] = el ? el.value.trim() : '';
+    });
+    return o;
+  }
+
+  // Dönen değer: 'NB-1234' ya da null (hata/zaman aşımı). Asla reddedilmez.
+  function talepGonder(kaynak, beklemeMs){
+    let istek;
+    try{
+      istek = fetch(TALEP_URL, {
+        method: 'POST', keepalive: true, credentials: 'same-origin',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify(talepYuku(kaynak))
+      }).then(r => r.ok ? r.json() : null)
+        .then(j => (j && j.ok && /^NB-[0-9]{3,10}$/.test(j.talep_no || '')) ? j.talep_no : null)
+        .catch(() => null);
+    }catch(e){ istek = Promise.resolve(null); }
+    if(!beklemeMs) return istek;
+    return Promise.race([istek, new Promise(res => setTimeout(() => res(null), beklemeMs))]);
+  }
+
   document.getElementById('sendWhatsapp').addEventListener('click', ()=>{
     if(!validateRequired()) return;
-    const text = encodeURIComponent(buildMessage());
-    openExternal('https://wa.me/905303931840?text=' + text);
+    const btn = document.getElementById('sendWhatsapp');
+    if(btn.dataset.busy === '1') return;
+    btn.dataset.busy = '1';
+    setTimeout(()=>{ btn.dataset.busy = ''; }, 2500);
+    // Tarayıcı açılır pencereyi engellemesin diye pencere tıklama anında açılır, adres sonra verilir.
+    let pencere = null;
+    try{ pencere = window.open('about:blank', '_blank'); if(pencere) pencere.opener = null; }catch(e){ pencere = null; }
+    talepGonder('site_whatsapp', 1500).then(no=>{
+      const url = 'https://wa.me/905303931840?text=' + encodeURIComponent(buildMessage(no));
+      if(pencere && !pencere.closed){ pencere.location.href = url; }
+      else { openExternal(url); }
+    });
   });
+
+  // E-posta düğmesi: form gonder.php'ye gitmeye devam eder; ayrıca veri panele de iletilir.
+  form.addEventListener('submit', ()=>{ talepGonder('site_eposta', 0); });
 
   if(new URLSearchParams(window.location.search).get('gonderildi') === '1'){
     alert('Teşekkürler, talebiniz alındı. En kısa sürede dönüş yapacağız.');
