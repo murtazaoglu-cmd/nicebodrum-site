@@ -747,20 +747,38 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
 
   /* CONTROL X PROMO */
-  .cx-promo{padding:80px 0;background:#071B3A;border-top:1px solid #1B3F73;border-bottom:1px solid #1B3F73;}
-  .cx-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
-  .cx-promo .mono{color:#FFAA3C;}
-  .cx-promo h2{font-size:clamp(2rem,4.4vw,3.2rem);color:#F4F8FF;margin-top:10px;}
-  .cx-promo h2 em{font-style:normal;color:#78BEFF;}
-  .cx-promo p.cx-lead{color:#A9C0DE;margin-top:16px;max-width:520px;}
-  .cx-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;list-style:none;}
-  .cx-tags li{border:1px solid #1B3F73;background:rgba(255,255,255,.04);border-radius:999px;padding:7px 14px;font-size:.84rem;color:#F4F8FF;}
-  .cx-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px;}
-  .cx-actions .btn.cx{background:#FFAA3C;border-color:#FFAA3C;color:#071B3A;}
-  .cx-actions .btn.cx:hover{background:#F4F8FF;border-color:#F4F8FF;}
-  .cx-actions .btn.cx-ghost{border-color:#FFAA3C;color:#FFAA3C;}
-  .cx-actions .btn.cx-ghost:hover{background:#FFAA3C;color:#071B3A;}
-  .cx-stores{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;}
+  .cxs{position:relative;background:linear-gradient(180deg,#071B3A 0%,#0A2550 160%);color:#F4F8FF;padding:52px 0 44px;border-bottom:1px solid #1B3F73;}
+  .cxs::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--bronze) 18%,#78BEFF 50%,var(--bronze) 82%,transparent);}
+  .cxs .mono{color:#FFAA3C;}
+  .cxs-label{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .cxs-label b{font-weight:600;background:#FFAA3C;color:#071B3A;border-radius:999px;padding:2px 9px;letter-spacing:.08em;}
+  .cxs-car{position:relative;margin-top:16px;border:1px solid #1B3F73;border-radius:24px;background:rgba(255,255,255,.03);overflow:hidden;}
+  .cxs-car:focus-visible{outline:3px solid #78BEFF;outline-offset:3px;}
+  .cxs-vp{overflow:hidden;touch-action:pan-y;}
+  .cxs-track{display:flex;transition:transform .55s cubic-bezier(.4,0,.2,1);}
+  .cxs-slide{flex:0 0 100%;min-width:0;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;align-content:center;padding:34px 56px;}
+  .cxs-slide h2{font-size:clamp(2.1rem,4.4vw,3.5rem);color:#F4F8FF;}
+  .cxs-slide h2 em{font-style:normal;color:#78BEFF;}
+  .cxs-slide p{color:#A9C0DE;font-size:1.08rem;margin-top:16px;max-width:520px;}
+  .cxs-phone{display:flex;justify-content:center;}
+  .cxs-phone img{width:min(232px,60vw);height:auto;aspect-ratio:520/1125;border-radius:26px;border:1px solid #1B3F73;box-shadow:0 22px 50px rgba(0,0,0,.5),0 0 70px rgba(120,190,255,.14);-webkit-user-drag:none;user-select:none;}
+  .cxs-bar{display:none;height:3px;background:rgba(255,255,255,.08);}
+  .cxs-bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#FFAA3C,#78BEFF);transform-origin:left;animation:cxsP 6.5s linear forwards;}
+  .cxs-car.is-paused .cxs-bar i{animation-play-state:paused;}
+  @keyframes cxsP{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  .cxs-js .cxs-bar{display:block;}
+  .cxs-ctl{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 12px 16px;}
+  .cxs-ctl button{font:inherit;cursor:pointer;color:#F4F8FF;}
+  .cxs-ar,.cxs-pp{width:40px;height:40px;border-radius:50%;border:1px solid #1B3F73;background:#0A2550;display:inline-flex;align-items:center;justify-content:center;font-size:1.1rem;line-height:1;transition:background .2s,border-color .2s;}
+  .cxs-ar:hover,.cxs-pp:hover{background:#1B3F73;border-color:#78BEFF;}
+  .cxs-ctl button:focus-visible{outline:3px solid #78BEFF;outline-offset:2px;}
+  .cxs-dots{display:flex;gap:2px;}
+  .cxs-dot{width:28px;height:28px;background:none;border:0;padding:0;display:inline-flex;align-items:center;justify-content:center;}
+  .cxs-dot::before{content:"";width:10px;height:10px;border-radius:50%;background:#3d5f8f;transition:all .25s;}
+  .cxs-dot[aria-current="true"]::before{background:#FFAA3C;width:26px;border-radius:6px;}
+  .cxs-pp{margin-left:6px;font-size:.6rem;letter-spacing:-1px;}
+  .cxs-cta{margin-top:26px;}
+  .cxs .cx-stores{display:flex;gap:12px;flex-wrap:wrap;align-items:center;}
   .cx-store{display:inline-flex;align-items:center;gap:12px;padding:11px 18px 11px 14px;border-radius:12px;border:1px solid #1B3F73;background:#0A2550;color:#F4F8FF;transition:all .2s;}
   .cx-store svg{width:26px;height:26px;flex:none;}
   .cx-store small{display:block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:#A9C0DE;line-height:1.2;}
@@ -769,13 +787,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .cx-store.play small{color:#3a2a0c;}
   .cx-store:hover{transform:translateY(-2px);border-color:#78BEFF;}
   .cx-store.play:hover{background:#F4F8FF;border-color:#F4F8FF;}
-  .cx-trial{margin-top:16px;font-size:.88rem;color:#A9C0DE;}
-  .cx-trial b{color:#F4F8FF;}
-  .cx-trial a{color:#78BEFF;text-decoration:underline;text-underline-offset:3px;}
-  @media(max-width:520px){.cx-store{width:100%;}}
-  .cx-phone{display:flex;justify-content:center;}
-  .cx-phone img{width:min(280px,66vw);height:auto;border-radius:26px;border:1px solid #1B3F73;box-shadow:0 26px 60px rgba(0,0,0,.5);}
-  @media(max-width:900px){.cx-grid{grid-template-columns:1fr;}.cx-promo{padding:56px 0;}}
+  .cxs .cx-actions{display:flex;gap:12px;flex-wrap:wrap;margin-left:auto;}
+  .cxs .cx-actions .btn.cx{background:#FFAA3C;border-color:#FFAA3C;color:#071B3A;}
+  .cxs .cx-actions .btn.cx:hover{background:#F4F8FF;border-color:#F4F8FF;}
+  .cxs .cx-actions .btn.cx-ghost{border-color:#FFAA3C;color:#FFAA3C;}
+  .cxs .cx-actions .btn.cx-ghost:hover{background:#FFAA3C;color:#071B3A;}
+  .cxs-cta-row{display:flex;gap:16px 24px;flex-wrap:wrap;align-items:center;}
+  .cxs-notes{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 24px;font-size:.88rem;color:#A9C0DE;}
+  .cxs-notes b{color:#F4F8FF;}
+  .cxs-notes a{color:#78BEFF;text-decoration:underline;text-underline-offset:3px;}
+  .cxs-fine{margin-top:10px;font-size:.78rem;color:#7f9bc2;}
+  @media(max-width:900px){
+    .cxs{padding:40px 0 36px;}
+    .cxs-slide{grid-template-columns:1fr;gap:22px;padding:26px 22px 28px;}
+    .cxs-phone img{width:min(176px,48vw);}
+    .cxs .cx-actions{margin-left:0;}
+  }
+  @media(max-width:520px){.cx-store{width:100%;}.cxs .cx-actions .btn{flex:1 1 100%;justify-content:center;}}
+  @media (prefers-reduced-motion: reduce){.cxs-track{transition:none;}.cxs-bar,.cxs-pp{display:none!important;}}
 
   /* NAV-FIT */
   .nav{max-width:1320px;}
@@ -937,6 +966,101 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<!-- CONTROL X ACCESS TANITIM (SLIDER) -->
+<section class="cxs" id="control-x" aria-label="Control X Access – Nice Bodrum">
+  <div class="wrap">
+    <p class="cxs-label"><span class="mono">Control X Access – Nice Bodrum</span><span class="mono"><b>Yeni</b></span></p>
+    <div class="cxs-car" id="cxs" role="region" aria-roledescription="carousel" aria-label="Control X Access özellikleri" tabindex="0">
+      <div class="cxs-vp">
+        <div class="cxs-track" aria-live="off">
+          <div class="cxs-slide" role="group" aria-roledescription="slide" aria-label="1/5">
+            <div><h2>Kapınız artık <em>telefonunuzda.</em></h2><p>Bahçe kapınızı, garajınızı ya da giriş kapınızı tek dokunuşla açın. Mevcut kapı motorunuza takılır. Kurulumu Nice Bodrum ekibi yapar.</p></div>
+            <div class="cxs-phone"><img src="/img/control-x/app-01.webp" width="520" height="1125" fetchpriority="high" decoding="async" draggable="false" alt="Control X Access uygulamasında ana ekran: Bahçe Kapısı hazır, ortada büyük Kapıyı Aç düğmesi"></div>
+          </div>
+          <div class="cxs-slide" role="group" aria-roledescription="slide" aria-label="2/5">
+            <div><h2>Misafire <em>süreli anahtar</em></h2><p>Misafirinize, temizlikçinize ya da ustanıza 2 saat, 24 saat, 3 gün, 7 gün ya da 30 günlük erişim verin; süre dolunca erişim kendiliğinden biter. İsterseniz belirli gün ve saatlerde.</p></div>
+            <div class="cxs-phone"><img src="/img/control-x/app-08.webp" width="520" height="1125" loading="lazy" decoding="async" draggable="false" alt="Control X Access uygulamasında Misafir Ekle ekranı: erişim süresi seçenekleri (2 saat, 24 saat, 3 gün, 7 gün, 30 gün) ve haftalık tekrar"></div>
+          </div>
+          <div class="cxs-slide" role="group" aria-roledescription="slide" aria-label="3/5">
+            <div><h2>Ailenize <em>kendi telefonları</em></h2><p>Bir abonelikle 5 telefon: siz ve davet ettiğiniz 4 aile telefonu. Her biri kendi telefonundan açar.</p></div>
+            <div class="cxs-phone"><img src="/img/control-x/app-09.webp" width="520" height="1125" loading="lazy" decoding="async" draggable="false" alt="Control X Access uygulamasında Telefonlarım ekranı: bir abonelikte 5 telefon, aile üyeleri için davet"></div>
+          </div>
+          <div class="cxs-slide" role="group" aria-roledescription="slide" aria-label="4/5">
+            <div><h2><em>Kim, ne zaman</em> açtı?</h2><p>Kapı açıldığında ya da açık kaldığında telefonunuza haber gelir; geçmiş ekranında kimin hangi kapıyı ne zaman açtığını görürsünüz.</p></div>
+            <div class="cxs-phone"><img src="/img/control-x/app-05.webp" width="520" height="1125" loading="lazy" decoding="async" draggable="false" alt="Control X Access uygulamasında Geçmiş Kayıtlar ekranı: hangi kapının kim tarafından hangi saatte açıldığı"></div>
+          </div>
+          <div class="cxs-slide" role="group" aria-roledescription="slide" aria-label="5/5">
+            <div><h2>Evler, siteler, <em>işyerleri</em></h2><p>Villa ve yazlıktan site ve apartmana, ofis ve depoya: kumanda dağıtmadan, yetkilendirerek.</p></div>
+            <div class="cxs-phone"><img src="/img/control-x/app-10.webp" width="520" height="1125" loading="lazy" decoding="async" draggable="false" alt="Control X Access uygulamasında site yönetimi ekranı: daire, kapı ve cihaz sayıları, site kodu ve yöneticiler"></div>
+          </div>
+        </div>
+      </div>
+      <div class="cxs-bar" aria-hidden="true"><i></i></div>
+      <div class="cxs-ctl" hidden>
+        <button type="button" class="cxs-ar cxs-prev" aria-label="Önceki slayt"><span aria-hidden="true">&#8592;</span></button>
+        <div class="cxs-dots">
+          <button type="button" class="cxs-dot" aria-label="1. slayta git" aria-current="true"></button>
+          <button type="button" class="cxs-dot" aria-label="2. slayta git"></button>
+          <button type="button" class="cxs-dot" aria-label="3. slayta git"></button>
+          <button type="button" class="cxs-dot" aria-label="4. slayta git"></button>
+          <button type="button" class="cxs-dot" aria-label="5. slayta git"></button>
+        </div>
+        <button type="button" class="cxs-ar cxs-next" aria-label="Sonraki slayt"><span aria-hidden="true">&#8594;</span></button>
+        <button type="button" class="cxs-pp" aria-label="Otomatik kaydırmayı duraklat"><span aria-hidden="true">&#10074;&#10074;</span></button>
+      </div>
+    </div>
+    <div class="cxs-cta">
+      <div class="cxs-cta-row">
+        <div class="cx-stores">
+          <a class="cx-store play" href="https://play.google.com/store/apps/details?id=com.nicebodrum.nicemodul" data-store="google_play" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4.5 2.6c-.3.2-.5.6-.5 1.1v16.6c0 .5.2.9.5 1.1l9.3-9.4L4.5 2.6zm10.7 8.3 2.7-2.7L6.4 2.1l8.8 8.8zm0 2.2-8.8 8.8 11.5-6.1-2.7-2.7zm3.9-3.7-3 3 3 3 2.9-1.6c.8-.5.8-1.4 0-1.9l-2.9-2.5z"/></svg><span><small>Android için</small><b>Google Play'den indirin</b></span></a>
+          <a class="cx-store" href="https://apps.apple.com/tr/app/id6830173899" data-store="app_store" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 7.5v7M9 12l3 3 3-3M10 19h4"/></svg><span><small>iPhone için</small><b>App Store'dan indirin</b></span></a>
+        </div>
+        <div class="cx-actions">
+          <a class="btn cx" href="/control-x-access">Detaylı bilgi</a>
+          <a class="btn cx-ghost" href="https://wa.me/905303931840?text=Merhaba%2C%20Control%20X%20Access%20i%C3%A7in%20%C3%BCcretsiz%20ke%C5%9Fif%20istiyorum" target="_blank" rel="noopener">Ücretsiz keşif</a>
+        </div>
+      </div>
+      <div class="cxs-notes">
+        <span><b>Her pakette 1 ay ücretsiz deneme.</b> Fiyat için bize ulaşın. <a href="/indir">Uygulamayı indirin</a></span>
+        <span>Uygulama desteği: <a href="mailto:destek@nicebodrum.com">destek@nicebodrum.com</a></span>
+      </div>
+      <p class="cxs-fine">Ekran görüntülerindeki isimler örnektir.</p>
+    </div>
+  </div>
+</section>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-store]');if(!a)return;try{if(window.gtag)gtag('event','app_store_click',{store:a.getAttribute('data-store'),link_location:'anasayfa'});}catch(x){}},true);
+</script>
+<script>/* CX-SLIDER */
+(function(){
+var c=document.getElementById('cxs');if(!c)return;
+var tr=c.querySelector('.cxs-track'),sl=[].slice.call(tr.children),dots=[].slice.call(c.querySelectorAll('.cxs-dot')),bar=c.querySelector('.cxs-bar i'),pp=c.querySelector('.cxs-pp'),vp=c.querySelector('.cxs-vp'),n=sl.length,i=0,u=false,hv=false,fc=false,dg=false,rm=window.matchMedia('(prefers-reduced-motion: reduce)');
+c.querySelector('.cxs-ctl').hidden=false;c.parentNode.parentNode.classList.add('cxs-js');
+function au(){return!rm.matches&&!u&&!hv&&!fc&&!dg&&!document.hidden}
+function sy(){c.classList.toggle('is-paused',!au());tr.setAttribute('aria-live',au()?'off':'polite')}
+function go(k){i=(k+n)%n;tr.style.transform='translateX('+(-i*100)+'%)';sl.forEach(function(s,j){s.setAttribute('aria-hidden',j===i?'false':'true')});dots.forEach(function(d,j){if(j===i)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')});bar.style.animation='none';void bar.offsetWidth;bar.style.animation='';sy()}
+bar.addEventListener('animationend',function(){if(au())go(i+1)});
+c.querySelector('.cxs-prev').onclick=function(){go(i-1)};
+c.querySelector('.cxs-next').onclick=function(){go(i+1)};
+dots.forEach(function(d,j){d.onclick=function(){go(j)}});
+pp.onclick=function(){u=!u;pp.setAttribute('aria-label',u?'Otomatik kaydırmayı başlat':'Otomatik kaydırmayı duraklat');pp.firstChild.textContent=u?'▶':'❚❚';sy()};
+c.addEventListener('keydown',function(e){var k=e.key;if(k==='ArrowLeft'){go(i-1);e.preventDefault()}else if(k==='ArrowRight'){go(i+1);e.preventDefault()}});
+c.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){hv=true;sy()}});
+c.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'){hv=false;sy()}});
+c.addEventListener('focusin',function(e){try{if(e.target.matches(':focus-visible')){fc=true;sy()}}catch(x){}});
+c.addEventListener('focusout',function(e){if(!c.contains(e.relatedTarget)){fc=false;sy()}});
+document.addEventListener('visibilitychange',sy);
+if(rm.addEventListener)rm.addEventListener('change',sy);
+var x0=0,y0=0,mv=false,dx=0,id=null;
+vp.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&e.button!==0)return;x0=e.clientX;y0=e.clientY;dx=0;mv=false;id=e.pointerId;dg=true;sy()});
+vp.addEventListener('pointermove',function(e){if(!dg||e.pointerId!==id)return;dx=e.clientX-x0;if(!mv&&Math.abs(dx)>8&&Math.abs(dx)>Math.abs(e.clientY-y0)){mv=true;tr.style.transition='none';try{vp.setPointerCapture(id)}catch(x){}}if(mv)tr.style.transform='translateX(calc('+(-i*100)+'% + '+dx+'px))'});
+function end(){if(!dg)return;dg=false;tr.style.transition='';if(mv){go(Math.abs(dx)>50?i+(dx<0?1:-1):i)}else sy();mv=false}
+vp.addEventListener('pointerup',end);vp.addEventListener('pointercancel',end);
+window.addEventListener('load',function(){sl.forEach(function(s){var m=s.querySelector('img');if(m)m.loading='eager'})});
+go(0);
+})();
+</script>
+
 <div class="stat-strip">
   <div class="wrap">
     <div class="stat"><div class="num">4</div><div class="lbl">Hizmet Alanı</div></div>
@@ -1022,33 +1146,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </section>
-
-<!-- CONTROL X ACCESS TANITIM -->
-<section class="cx-promo" id="control-x">
-  <div class="wrap cx-grid">
-    <div>
-      <span class="mono">Yeni · Control X Access</span>
-      <h2>Kapınız artık <em>telefonunuzda.</em></h2>
-      <p class="cx-lead">Bahçe kapınızı, garajınızı ya da sitenizin giriş kapısını tek dokunuşla açın. Mevcut kapı motorunuza takılır; aileniz, misafirleriniz ve görevlileriniz için erişimi siz belirlersiniz. Kurulumu Nice Bodrum ekibi yapar.</p>
-      <ul class="cx-tags"><li>Villa ve evler</li><li>Siteler ve apartmanlar</li><li>İşyerleri</li><li>iPhone ve Android</li></ul>
-      <div class="cx-stores">
-        <a class="cx-store play" href="https://play.google.com/store/apps/details?id=com.nicebodrum.nicemodul" data-store="google_play" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4.5 2.6c-.3.2-.5.6-.5 1.1v16.6c0 .5.2.9.5 1.1l9.3-9.4L4.5 2.6zm10.7 8.3 2.7-2.7L6.4 2.1l8.8 8.8zm0 2.2-8.8 8.8 11.5-6.1-2.7-2.7zm3.9-3.7-3 3 3 3 2.9-1.6c.8-.5.8-1.4 0-1.9l-2.9-2.5z"/></svg><span><small>Android için</small><b>Google Play'den indirin</b></span></a>
-        <a class="cx-store" href="https://apps.apple.com/tr/app/id6830173899" data-store="app_store" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 7.5v7M9 12l3 3 3-3M10 19h4"/></svg><span><small>iPhone için</small><b>App Store'dan indirin</b></span></a>
-      </div>
-      <p class="cx-trial"><b>Her pakette 1 ay ücretsiz deneme.</b> Fiyat için bize ulaşın. <a href="/indir">Uygulamayı indirin</a></p>
-      <div class="cx-actions">
-        <a class="btn cx" href="/control-x-access">Control X Access'i inceleyin</a>
-        <a class="btn cx-ghost" href="https://wa.me/905303931840?text=Merhaba%2C%20Control%20X%20Access%20i%C3%A7in%20%C3%BCcretsiz%20ke%C5%9Fif%20istiyorum" target="_blank" rel="noopener">Keşif ve bilgi için yazın</a>
-      </div>
-    </div>
-    <div class="cx-phone">
-      <img src="/img/control-x/ekran-1.webp" width="450" height="800" loading="lazy" decoding="async" alt="Control X Access uygulamasında kapı açma ekranı">
-    </div>
-  </div>
-</section>
-<script>
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-store]');if(!a)return;try{if(window.gtag)gtag('event','app_store_click',{store:a.getAttribute('data-store'),link_location:'anasayfa'});}catch(x){}},true);
-</script>
 
 <!-- TECHNICAL SPECS -->
 <section class="tech" id="teknik">
