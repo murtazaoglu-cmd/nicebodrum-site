@@ -1,6 +1,6 @@
 # Nice Bodrum
 
-> Bitez (Bodrum) merkezli Nice marka kapı motoru satış, montaj ve servis işletmesi: kayar kapı motoru, döner kapı motoru, bariyer sistemi, özel ölçü bahçe kapısı imalatı, kapı motoru arıza onarımı ve telefondan kapı açma (Control X Access; iPhone ve Android uygulaması Google Play ve App Store'da). Hizmet bölgesi Bodrum yarımadasıdır; Muğla'nın diğer ilçelerinde planlı projelere bakılır. Bodrum yarımadasında yerinde keşif ücretsizdir; fiyat sabit liste olarak yayınlanmaz, keşif sonrası yazılı teklifle bildirilir. Türkçe ve İngilizce destek verilir.
+> Bitez (Bodrum) merkezli Nice marka kapı motoru satış, montaj ve servis işletmesi: kayar kapı motoru, döner kapı motoru, bariyer sistemi, özel ölçü bahçe kapısı imalatı, kapı motoru arıza onarımı ve telefondan kapı açma (Control X Access; iPhone ve Android uygulaması Google Play ve App Store'da). Hizmet bölgesi Bodrum yarımadası ve Milas'tır; Muğla'nın diğer ilçeleri için proje bazlı görüşme yapılabilir. Bodrum yarımadasında yerinde keşif ücretsizdir; fiyat sabit liste olarak yayınlanmaz, keşif sonrası yazılı teklifle bildirilir. Türkçe ve İngilizce destek verilir.
 
 ## Hizmetler ve ana sayfalar
 - [Ana Sayfa](https://nicebodrum.com/): Hizmetler, motor serileri, garanti ve bakım, SSS
@@ -13,7 +13,10 @@
 - [Fiyat Rehberi](https://nicebodrum.com/fiyat): Fiyatı belirleyen faktörler (rakam içermez)
 - [Kurumsal Hizmetler](https://nicebodrum.com/kurumsal): Site yönetimi, emlak ofisi ve otel iş ortaklıkları
 - [Yaz Öncesi Bakım](https://nicebodrum.com/yaz-bakim-kampanyasi): Sezon öncesi bakım kapsamı
-- [Muğla Geneli](https://nicebodrum.com/mugla-kapi-motoru): Bodrum dışındaki ilçeler için çalışma şekli
+- [Muğla Kapsamı](https://nicebodrum.com/mugla-kapi-motoru): Bodrum yarımadası ve Milas hizmet bölgesi; diğer Muğla ilçeleri için proje bazlı görüşme
+- [Kapı Motoru Servisi Bodrum](https://nicebodrum.com/kapi-motoru-servisi-bodrum): Kapı motoru arıza tespiti, tamir ve bakım
+- [Kayar Kapı Motoru Bodrum](https://nicebodrum.com/kayar-kapi-motoru-bodrum): Kayar (sürgülü) kapı motoru: nasıl çalışır, kime uygun
+- [Milas Kapı Motoru](https://nicebodrum.com/milas-kapi-motoru): Milas'ta kapı motoru ve otomatik bahçe kapısı
 
 ## Rehberler
 - [Arıza Rehberi](https://nicebodrum.com/ariza): Kapı motoru çalışmıyorsa 5 dakikalık kontrol ve 8 yaygın arıza belirtisi
