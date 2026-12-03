@@ -4,6 +4,7 @@
 
 ## Hizmetler ve ana sayfalar
 - [Ana Sayfa](https://nicebodrum.com/): Hizmetler, motor serileri, garanti ve bakım, SSS
+- [Bodrum'da Otomatik Kapı Sistemleri](https://nicebodrum.com/otomatik-kapi-bodrum): Kayar kapı, kanatlı bahçe kapısı ve bariyer sistemleri; ücretsiz keşif, montaj ve servis; bölgeler, sık sorulan sorular
 - [Control X Access](https://nicebodrum.com/control-x-access): Telefondan kapı açma; aile ve süreli misafir erişimi, kapı durumu, Wi-Fi/Ethernet/4G seçenekleri. Buton (kuru kontak) girişi olan kapı motorlarıyla çalışır; uygunluk keşifte kontrol edilir
 - [Control X Access'i indirin](https://nicebodrum.com/indir): Uygulama iPhone ve Android'de yayında; telefona göre doğru mağazaya yönlendirir, bilgisayarda iki mağaza düğmesi ve QR kodu gösterir. Her pakette 1 ay ücretsiz deneme; fiyat için iletişime geçilir
 - [Control X Access - Google Play](https://play.google.com/store/apps/details?id=com.nicebodrum.nicemodul): Android uygulaması

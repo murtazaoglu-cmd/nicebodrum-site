@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nicebodrum.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nicebodrum.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nicebodrum.com/en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nicebodrum.com/"/>
@@ -101,5 +101,11 @@
   <url>
     <loc>https://nicebodrum.com/akyarlar-kapi-motoru</loc>
     <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://nicebodrum.com/otomatik-kapi-bodrum</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 </urlset>
